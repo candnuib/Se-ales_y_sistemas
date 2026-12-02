@@ -32,7 +32,7 @@ En el estudio de señales y sistemas se analiza cómo una entrada se transforma 
 
 ## ¿Qué es una señal en tiempo continuo?
 
-Es una señal o función cualquiera $f(t)$ (o $x(t)$) definida con respecto al tiempo $t$ para todo valor real, teóricamente en el intervalo $-\infty \le t \le \infty$. En una computadora se aproxima usando incrementos de tiempo muy pequeños.
+Es una señal o función cualquiera $f(t)$ ( $x(t)$) definida con respecto al tiempo $t$ para todo valor real, teóricamente en el intervalo $-\infty \le t \le \infty$. En una computadora se aproxima usando incrementos de tiempo muy pequeños.
 
 ## Señal en tiempo discreto y muestreo
 
