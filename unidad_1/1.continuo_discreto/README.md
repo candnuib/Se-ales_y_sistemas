@@ -32,7 +32,7 @@ En el estudio de señales y sistemas se analiza cómo una entrada se transforma 
 
 ## ¿Qué es una señal en tiempo continuo?
 
-Es una señal o función cualquiera $f(t)$ ( $x(t)$) definida con respecto al tiempo $t$ para todo valor real, teóricamente en el intervalo $-\infty \le t \le \infty$. En una computadora se aproxima usando incrementos de tiempo muy pequeños.
+Es una señal o función cualquiera $f(t)$ ( x(t) ) definida con respecto al tiempo $t$ para todo valor real, teóricamente en el intervalo $-\infty \le t \le \infty$. En una computadora se aproxima usando incrementos de tiempo muy pequeños.
 
 ## Señal en tiempo discreto y muestreo
 
@@ -107,6 +107,6 @@ plt.show()
 
 - **Referencia:** John G. Proakis y Dimitris G. Manolakis, *Tratamiento digital de señales* (*Digital Signal Processing*).
 - **Recomendaciones para empezar:**
-  - Relaciona siempre la notación matemática ($x(t)$, $x[n]$, $h(t)$, $y(t)$) con casos físicos o de código (sensores, audio, filtros, arreglos en Python/NumPy).
+  - Relaciona siempre la notación matemática ($x(t)$, $x[n]$, $h(t)$, y(t)) con casos físicos o de código (sensores, audio, filtros, arreglos en Python/NumPy).
   - Modifica `ts` y los rangos de frecuencia en el código para observar cómo cambia la representación discreta respecto a la curva continua.
   - Refuerza primero la intuición visual y temporal antes de pasar a transformadas y análisis de frecuencia.
