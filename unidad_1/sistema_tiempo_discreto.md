@@ -8,7 +8,7 @@ Descripcion Entrada-Salida de sistema como relación E-S ignorando la estructura
 
 x(n) -> T -> y(n)
 
-y(n) es la respuesta del sistea ante x(n)
+y(n) es la respuesta del sistema ante x(n)
 
 Ejemplo: encuentre la respuesta de.
 
