@@ -15,7 +15,7 @@ Para medir qué tan "grande" es una señal discreta a lo largo del tiempo, se de
   $$P_N = \frac{1}{2N+1} \sum_{n=-N}^{N} |x[n]|^2, \qquad P_\infty = \lim_{N \to \infty} \frac{1}{2N+1} \sum_{n=-N}^{N} |x[n]|^2$$
 
 ### Reglas de clasificación
-* **Señal de energía:** Tiene energía finita ($0 < E_\infty < \infty$). Como se concentra o se desvanece con el tiempo, su potencia promedio es $P_\infty = 0$. *(Ejemplo: una secuencia finita o una exponencial decreciente con $|a| < 1$ para $n \ge 0$).*
+* **Señal de energía:** Tiene energía finita ($0 < E_\infty < \infty$). Como se concentra o se desvanece con el tiempo, su potencia promedio es $P_\infty = 0$. *(Ejemplo: una secuencia finita o una exponencial decreciente con ).$|a| < 1$ para $n \ge 0$*
 * **Señal de potencia:** Tiene potencia promedio finita y distinta de cero ($0 < P_\infty < \infty$). Al mantenerse activa indefinidamente, su energía total es $E_\infty = \infty$. *(Ejemplo: una señal periódica o una constante).*
 * **Ni de energía ni de potencia:** Ni $E_\infty$ ni $P_\infty$ son finitas (ambas divergen a $\infty$). *(Ejemplo: una rampa o una exponencial creciente con $|a| > 1$).*
 
