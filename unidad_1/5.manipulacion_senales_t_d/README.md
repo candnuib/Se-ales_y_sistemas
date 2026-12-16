@@ -23,7 +23,7 @@ Consiste en recorrer la señal a lo largo del eje $n$ mediante un desplazamiento
 
 <img width="599" height="457" alt="image" src="https://github.com/user-attachments/assets/0a5b928b-14f4-45f6-9792-acc7e49586e6" />
 
-**Caso 2 — Adelanto de $2$ muestras ($k = -2 \implies x(n - (-2)) = x(n + 2)$):**
+**Caso 2 — Adelanto de $2$ muestras $k = -2 \implies x(n - (-2)) = x(n + 2)$:**
 
 <img width="603" height="462" alt="image" src="https://github.com/user-attachments/assets/118d1db0-a4f9-4d26-9217-e1d76200ad96" />
 
