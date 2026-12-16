@@ -7,7 +7,9 @@ Para entenderlas, usaremos como ejemplo una señal que vale `1` en $n=1$, `4` en
 ---
 
 ### 1. Representación Gráfica
-Consiste en dibujar cada muestra como una línea vertical con un punto en la cima (*gráfica de tallo o stem*) sobre el eje horizontal de índices enteros $n$. Entre un entero y otro **no existe señal** (es indefinida, no vale cero).
+Consiste en dibujar cada muestra como una línea vertical con un punto en la cima (*gráfica de tallo o stem*) sobre el eje horizontal de índices enteros n. Entre un entero y otro **no existe señal** (es indefinida, no vale cero).
+
+<img width="885" height="436" alt="image" src="https://github.com/user-attachments/assets/cabd4ba8-707d-40fa-9942-ce4f41ae49c0" />
 
 ### 2. Representación Funcional
 Describe la señal mediante una llave matemática indicando qué valor toma $x(n)$ para cada índice o conjunto de índices $n$:
