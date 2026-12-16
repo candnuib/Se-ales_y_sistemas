@@ -55,5 +55,5 @@ $$\Delta V = \frac{V_{\text{ref}}}{2^{10}} = \frac{V_{\text{ref}}}{1024}$$
 
 ## 5. Programas de Apoyo en Python
 
-1. **`Graficar_submuestreo.py`:** Útil para probar transformaciones de índices en secuencias discretas (reflexión, escalado temporal $\mu$ y desplazamiento $k$) con extensión por puntos[cite: 4].
+1. **`Graficar_submuestreo.py`:** Útil para probar transformaciones de índices en secuencias discretas (reflexión, escalado temporal $\mu$ y desplazamiento $k$) con extensión por puntos.
 2. **`practica_muestreo_aliasing.py`:** Enfocado en explorar $f_s$, $T_s$, comparación de la señal continua vs. muestreada, aparición de **aliasing** cuando $f > f_s/2$ y el escalonamiento en **10 bits** ($0\text{–}1023$).
