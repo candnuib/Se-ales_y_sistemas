@@ -4,7 +4,7 @@ Cuando pasamos de una señal en tiempo continuo a una en tiempo discreto o reduc
 
 ---
 
-## 1. Período de Muestreo $T_s$ y Frecuencia de Muestreo $f_s$
+## 1. Período de Muestreo T$_s$ y Frecuencia de Muestreo $f_s$
 
 - **Período de muestreo $T_s$:** Tiempo transcurrido entre una muestra y la siguiente (en segundos, $s$).
 - **Frecuencia de muestreo $f_s$:** Número de muestras tomadas por segundo (en hertz, $\text{Hz}$):
