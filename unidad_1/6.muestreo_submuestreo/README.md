@@ -42,7 +42,7 @@ Si la frecuencia de la señal supera el límite permitido para la tasa de muestr
 
 ## 4. Práctica de Laboratorio: ESP32 + DAC de 10 Bits con Timers
 
-En la práctica de laboratorio se trabajó con un **ESP32**, un **DAC de 10 bits** y **timers** para generar/leer señales a intervalos temporizados:
+En la práctica de laboratorio se trabajó con un **ESP32**, un **DAC de 10 bits** y **timers** para leer señales a intervalos temporizados:
 
 - **Resolución de 10 bits:** Un convertidor digital-analógico (DAC) de $10\text{ bits}$ dispone de $2^{10} = 1024$ niveles discretos de cuantización (códigos de $0$ a $1023$). El paso mínimo de voltaje depende del voltaje de referencia $V_{\text{ref}}$:
 
