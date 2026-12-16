@@ -1,6 +1,6 @@
 # 2. Formas de Representar una Señal en Tiempo Discreto
 
-Una vez que muestreamos una señal continua $x(t)$ cada $T_s$ segundos, obtenemos una secuencia de números $x[n]$ (o $x(n)$) indexada por el número entero $n$. Existen **cuatro formas equivalentes** de representar esta misma señal.
+Una vez que muestreamos una señal continua $x(t)$ cada $T_s$ segundos, obtenemos una secuencia de números $x[n]$ indexada por el número entero $n$. Existen **cuatro formas equivalentes** de representar esta misma señal.
 
 Para entenderlas, usaremos como ejemplo una señal que vale `1` en $n=1$, `4` en $n=2$, `1` en $n=3$ y `0` en cualquier otro instante.
 
