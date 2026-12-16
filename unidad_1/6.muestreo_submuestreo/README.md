@@ -11,7 +11,7 @@ Cuando pasamos de una señal en tiempo continuo a una en tiempo discreto o reduc
 
 $$f_s = \frac{1}{T_s}, \qquad T_s = \frac{1}{f_s}$$
 
-Si el período se duplica ($2T_s$, o "$\frac{1}{2t}$" si pensamos en una tasa reducida a la mitad respecto a un intervalo base), tomamos la mitad de muestras por unidad de tiempo, es decir, reducimos la tasa efectiva de muestreo.
+Si el período se duplica $2T_s$, o "$\frac{1}{2t}$" si pensamos en una tasa reducida a la mitad respecto a un intervalo base, tomamos la mitad de muestras por unidad de tiempo, es decir, reducimos la tasa efectiva de muestreo.
 
 ---
 
