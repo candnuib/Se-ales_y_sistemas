@@ -1,6 +1,6 @@
 # 5. Manipulación (Transformación) en el Tiempo de Señales en Tiempo Discreto
 
-La manipulación en el tiempo consiste en modificar el índice independiente $n$ de una señal discreta $x[n]$ (o $x(n)$) sin alterar los valores de amplitud de cada muestra. Las operaciones fundamentales sobre el eje temporal son el **desplazamiento** y la **reflexión**[cite: 2, 3].
+La manipulación en el tiempo consiste en modificar el índice independiente $n$ de una señal discreta $x[n]$ sin alterar los valores de amplitud de cada muestra. Las operaciones fundamentales sobre el eje temporal son el **desplazamiento** y la **reflexión**[cite: 2, 3].
 
 ---
 
