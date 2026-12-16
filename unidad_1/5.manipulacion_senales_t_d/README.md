@@ -19,7 +19,7 @@ Consiste en recorrer la señal a lo largo del eje $n$ mediante un desplazamiento
 
 <img width="594" height="457" alt="image" src="https://github.com/user-attachments/assets/79c1028f-24f6-41ee-81d5-c728fb00f398" />
 
-**Caso 1 — Atraso de $3$ muestras ($k = 3 \implies x(n - 3)$):**
+**Caso 1 — Atraso de $3$ muestras $k = 3 \implies x(n - 3)$:**
 
 <img width="599" height="457" alt="image" src="https://github.com/user-attachments/assets/0a5b928b-14f4-45f6-9792-acc7e49586e6" />
 
