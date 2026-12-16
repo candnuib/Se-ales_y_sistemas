@@ -46,7 +46,7 @@ Esta clasificación analiza la simetría de la señal al invertir el eje del tie
 
 * **Señal impar:** Es antisimétrica respecto al origen; al reflejarla en $n$, cambia de signo:
   $$x[-n] = -x[n] \quad \text{para todo } n$$
-  *(Nota: si es impar y está definida en $n = 0$, siempre cumple $x[0] = 0$).*
+  *(Nota: si es impar y está definida en n = 0, siempre cumple x[0] = 0).*
 
 ### Descomposición par e impar
 Cualquier señal discreta $x[n]$ puede escribirse como la suma de una parte par $x_p[n]$ y una parte impar $x_i[n]$:
